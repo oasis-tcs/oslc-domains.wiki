@@ -1,29 +1,23 @@
-NOTE: This wiki is provided by the [[http://www.oasis-open.org/|OASIS]] standards consortium as a collaborative tool for members of the [[http://www.oasis-open.org/committees/oslc-core/|OASIS OCLS Domains Technical Committee]] (Domains TC), who are permitted to post to these pages. As this is an official workspace of the TC, the [[http://www.oasis-open.org/who/intellectualproperty.php|OASIS IPR Policy]] and [[http://www.oasis-open.org/who/policies_procedures.php|other OASIS rules]] apply to its use.  To learn more about the work of the TC, send a comment, or join this effort, visit the [[http://www.oasis-open.org/committees/oslc-domains/|OASIS Lifecycle Integration Domains TC]] homepage.
+NOTE: This wiki is provided by the [OASIS](http://www.oasis-open.org/) standards consortium as a collaborative tool for members of the [OASIS OCLS Domains Technical Committee](http://www.oasis-open.org/committees/oslc-core/) (Domains TC), who are permitted to post to these pages. As this is an official workspace of the TC, the [OASIS IPR Policy](http://www.oasis-open.org/who/intellectualproperty.php) and [other OASIS rules](http://www.oasis-open.org/who/policies_procedures.php) apply to its use.  To learn more about the work of the TC, send a comment, or join this effort, visit the [OASIS Lifecycle Integration Domains TC](http://www.oasis-open.org/committees/oslc-domains/) homepage.
 
-Wiki pages are transient documents, so intermediate edits may not be saved.  TC members should move all permanent work and stable artifacts to the TC's [[http://www.oasis-open.org/committees/documents.php?wg_abbrev=oslc-core|document repository]], where the archival work product of the TC also can be viewed by the public.
+Wiki pages are transient documents, so intermediate edits may not be saved.  TC members should move all permanent work and stable artifacts to the TC's [document repository](http://www.oasis-open.org/committees/documents.php?wg_abbrev=oslc-core), where the archival work product of the TC also can be viewed by the public.
 
+To view an HTML file in the GitHub repository, click on the HTML document and see it rendered as HTML source. The prepend http://htmlpreview.github.io/? in front of the URL in the browser address bar in order to access the document as HTML, and to process the ReSpec source.
 
 # OSLC Domains TC Wiki
 <<TableOfContents(3)>>
 
 ## TC Home Page
-Public: [[http://www.oasis-open.org/committees/oslc-domains/|Public OSLC Core TC]]
-TC Private:[[https://www.oasis-open.org/apps/org/workgroup/oslc-domains/|Private OSLC Core TC]]
+Public: [Public OSLC Core TC](http://www.oasis-open.org/committees/oslc-domains/)
+TC Private:[Private OSLC Core TC](https://www.oasis-open.org/apps/org/workgroup/oslc-domains/)
 
 ## Working Documents
 
 The first set of 8 documents has been submitted to OASIS for review as a multi-document set. While we wait for the reviews to be done we have picked up a new document. This one will be submitted separately for review at some point in the future.
 
-||Title ||Status ||Date of last status change ||Editor ||Reviewers ||
-||[[https://tools.oasis-open.org/version-control/svn/oslc-core/trunk/specs/oslc-core.html|Overview 3.0]] || Public Review || ||Jim Amsden ||'''Martin Sarabura '''(edits applied) ||
-||[[https://tools.oasis-open.org/version-control/svn/oslc-core/trunk/specs/resource-preview.html|Resource Preview 3.0]] || Public Review || ||Jim Amsden ||'''Jean-Luc Johnson '''(edits applied)''', David Honey '''(edits applied) ||
-||[[https://tools.oasis-open.org/version-control/svn/oslc-core/trunk/specs/dialogs.html|Delegated Dialogs 3.0]] || Public Review || ||Jim Amsden ||'''Ian Green (edits applied), Martin Pain''' (no further changes) ||
-||[[https://tools.oasis-open.org/version-control/svn/oslc-core/trunk/specs/attachments.html|Attachments 3.0]] || Public Review || ||Jim Amsden ||Ian Green (edits applied), '''Nick Crossley '''(no further changes) ||
-||[[https://tools.oasis-open.org/version-control/svn/oslc-core/trunk/supporting-docs/link-guidance.html|Linking Guidance 3.0]] || Public Review || ||Jim Amsden ||'''Jean-Luc Johnson '''(edits applied) ||
-||[[https://tools.oasis-open.org/version-control/svn/oslc-core/trunk/specs/core-vocab.html|Core Vocabulary 3.0]] || Public Review || ||Jim Amsden ||'''David Honey''' (edits applied)''', '''Jad El-Khoury (edits applied)''', Nick Crossley '''(edits applied) - added oslc:range properties - oslc:range for oslc:creator, etc. dcterms:Agent or foaf:Person? ||
-||[[https://tools.oasis-open.org/version-control/svn/oslc-core/trunk/specs/discovery.html|Discovery 3.0]] || Public Review ||Jan 19 2016 ||Jim Amsden ||'''Martin Pain '''(edits applied) ||
-||[[https://tools.oasis-open.org/version-control/svn/oslc-core/trunk/specs/resource-shape.html|Resource Shapes 3.0]] || Public Review || ||Jim Amsden ||Jad El-Khoury (edits applied), Ian Green (edits applied), '''Nick Crossley '''(edits applied)''', Martin Pain''' (no further changes) ||
-||[[https://tools.oasis-open.org/version-control/svn/oslc-core/trunk/specs/tracked-resource-set.html|Tracked Resource Set 3.0]] ||In progress || ||Jim Amsden || ||
+Title | Status | Date of last status change | Editor | Reviewers
+----- | ------ | ------ | ------------ | ---------------------------
+[Architecture Management](https://tools.oasis-open.org/version-control/svn/oslc-core/trunk/specs/oslc-core.html) | Public Review | | Jim Amsden | Martin Sarabura (edits applied) 
 
 
 ### States
