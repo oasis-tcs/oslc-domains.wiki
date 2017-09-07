@@ -4,14 +4,11 @@ Wiki pages are transient documents, so intermediate edits may not be saved.  TC 
 
 To view an HTML file in the GitHub repository, click on the HTML document and see it rendered as HTML source. The prepend http://htmlpreview.github.io/? in front of the URL in the browser address bar in order to access the document as HTML, and to process the ReSpec source.
 
-# OSLC Domains TC Wiki
-<<TableOfContents(3)>>
-
-## TC Home Page
+# TC Home Page
 Public: [Public OSLC Core TC](http://www.oasis-open.org/committees/oslc-domains/)
 TC Private:[Private OSLC Core TC](https://www.oasis-open.org/apps/org/workgroup/oslc-domains/)
 
-## Working Documents
+# Working Documents
 
 The first set of 8 documents has been submitted to OASIS for review as a multi-document set. While we wait for the reviews to be done we have picked up a new document. This one will be submitted separately for review at some point in the future.
 
@@ -31,52 +28,27 @@ Title | Status | Date of last status change | Editor | Reviewers
  * TC review in progress - Document ready for review, emphasis on primary reviewers but all TC members encouraged to review
  * Requires additional review - Primary reviews complete, all TC members encouraged to read through and provide any additional comments
  * TC review complete - Ready to vote as Committee Draft
- * Committee Draft - OASIS [[https://www.oasis-open.org/policies-guidelines/tc-process#committeeDraft|Committee Draft]]
- * Public Review - Under official [[https://www.oasis-open.org/policies-guidelines/tc-process#publicReview|Public Review]]
+ * Committee Draft - OASIS [Committee Draft](https://www.oasis-open.org/policies-guidelines/tc-process#committeeDraft)
+ * Public Review - Under official [Public Review](https://www.oasis-open.org/policies-guidelines/tc-process#publicReview)
 
-### How to submit review comments
-At this stage in our development it is critical that all TC members review the documents and provide feedback in a timely fashion. The preferred approach is to submit review comments by email to the core committee [[mailto:oslc-core@lists.oasis-open.org|email list]]. Alternatively you may also send a personal email to Jim.
+## How to submit review comments
+At this stage in our development it is critical that all TC members review the documents and provide feedback in a timely fashion. The preferred approach is to submit review comments by email to the core committee [email list](mailto:oslc-core@lists.oasis-open.org).
 
-## Meetings
-### Schedule
-'''Regular meetings are held for 60 minutes on Thursdays at 10am US Eastern''' (see [[http://www.timeanddate.com/worldclock/fixedtime.html?msg=OSLC+Core+TC+meeting&iso=20140109T10&p1=43|time converter for other times]]).
+# Meetings
+## Schedule
+'''Regular meetings are held for 60 minutes on Thursdays at 10am US Eastern''' (see [time converter for other times](http://www.timeanddate.com/worldclock/fixedtime.html?msg=OSLC+Core+TC+meeting&iso=20140109T10&p1=43)).
 
-See [[https://www.oasis-open.org/apps/org/workgroup/oslc-core/calendar.php|OSLC Core TC Calendar]]
-
-See [[RecordingAttendence|Instructions for the chair to record attendance and update voter eligibility]]
-
-### Scribes
-See [[Meetings/Scribes]]
-
-### Next Meeting
- * [[http://wiki.oasis-open.org/oslc-core/Meetings/Telecon2017.01.19|Teleconference 2017.01.19]]
-
-### Previous Meetings
- * [[Meetings/Telecon2017.01.05|Teleconference 2017.01.05]] (Minutes not yet accepted)
-
-## Supporting and archived documentation
- * [[SpecWriterHandbook|Specification Writer's Handbook]]
- * [[SpecRoadmap|Document and Specification Roadmap]]
- * [[VocabStableURINotes|Vocabulary Stable URIs and Evolution Notes (inactive, concluded)]]
- * Use Cases & Requirements
-  * [[VocabUseCases|Misc Vocabulary]]
-  * [[DelegatedUIUseCases|Delegated UI]]
-  * [[LinkingGuidanceRequirements|Linking Guidance]]
-  * [[Discovery|Discovery and Compatibility with 2.0]]
-   * [[Discovery/Scenarios|Discovery scenarios]]
-  * [[V2Compatibility|OSLC v2 Interoperability and Compatibility]]
-  * [[OslcAndLdp|OSLC and LDP Overlap]]
-
+See [OSLC Domains TC Calendar](https://www.oasis-open.org/apps/org/workgroup/oslc-domains/calendar.php)
 
 ## References
- * [[http://docs.oasis-open.org/TChandbook/|OASIS: TC Handbook]]
- * [[https://www.oasis-open.org/policies-guidelines/tc-process|OASIS: Technical Committee Process]]
- * [[http://docs.oasis-open.org/specGuidelines/ndr/namingDirectives.html|OASIS: Directives for Filenames, URIs, Namespaces, and Metadata]]
- * [[https://www.oasis-open.org/policies-guidelines/interoperability-guidelines|OASIS: Interoperability Guidelines]]
- * [[https://www.oasis-open.org/policies-guidelines|OASIS: Policies and Guidelines]]
+ * [OASIS: TC Handbook](http://docs.oasis-open.org/TChandbook/)
+ * [OASIS: Technical Committee Process](https://www.oasis-open.org/policies-guidelines/tc-process)
+ * [OASIS: Directives for Filenames, URIs, Namespaces, and Metadata](http://docs.oasis-open.org/specGuidelines/ndr/namingDirectives.html)
+ * [OASIS: Interoperability Guidelines](https://www.oasis-open.org/policies-guidelines/interoperability-guidelines)
+ * [OASIS: Policies and Guidelines](https://www.oasis-open.org/policies-guidelines)
 
 ## About this wiki
-What is this wiki about?
+This is the wiki used by the OSLC Domains TC to capture additional information in support of the development of the OASIS OSLC domains specifications.
 
 ### How to use this site
 A Wiki is a collaborative site, any member of the TC can contribute and share.
