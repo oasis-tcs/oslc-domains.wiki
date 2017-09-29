@@ -36,7 +36,7 @@ At this stage in our development it is critical that all TC members review the d
 
 # Publishing OASIS OSLC Domain Specifications
 
-[ReSpec](https://github.com/w3c/respec/wiki) is used to develop the OASIS OSLC Domain specifications. However, OASIS has specific formatting requirements for specifications published to their document library. These specific formatting details are not yet handled by ReSpec and require manual publishing steps. See [Publishing OSLC Specifications] for the detailed publishing steps.
+[ReSpec](https://github.com/w3c/respec/wiki) is used to develop the OASIS OSLC Domain specifications. However, OASIS has specific formatting requirements for specifications published to their document library. These specific formatting details are not yet handled by ReSpec and require manual publishing steps. See [[Publishing OSLC Specifications]] for the detailed publishing steps.
 
 # Meetings
 ## Schedule
