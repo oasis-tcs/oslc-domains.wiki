@@ -23,7 +23,7 @@ Title | Status | Date of last status change | Editor | Reviewers
 [Requirements Management](http://htmlpreview.github.io/?https://github.com/oasis-tcs/oslc-domains/blob/master/rm/requirements-management-spec.html) | WD | | Mark Schulte | Full TC
 
 ### States
- * Current primary reviewers '''in bold'''
+ * Current primary reviewers **in bold**
  * In progress - Document being edited
  * TC review in progress - Document ready for review, emphasis on primary reviewers but all TC members encouraged to review
  * Requires additional review - Primary reviews complete, all TC members encouraged to read through and provide any additional comments
@@ -34,9 +34,13 @@ Title | Status | Date of last status change | Editor | Reviewers
 ## How to submit review comments
 At this stage in our development it is critical that all TC members review the documents and provide feedback in a timely fashion. The preferred approach is to submit review comments by email to the core committee [email list](mailto:oslc-core@lists.oasis-open.org).
 
+# Publishing OASIS OSLC Domain Specifications
+
+[ReSpec](https://github.com/w3c/respec/wiki) is used to develop the OASIS OSLC Domain specifications. However, OASIS has specific formatting requirements for specifications published to their document library. These specific formatting details are not yet handled by ReSpec and require manual publishing steps. See [Publishing OSLC Specifications] for the detailed publishing steps.
+
 # Meetings
 ## Schedule
-'''Regular meetings are held for 60 minutes on Thursdays at 10am US Eastern''' (see [time converter for other times](http://www.timeanddate.com/worldclock/fixedtime.html?msg=OSLC+Core+TC+meeting&iso=20140109T10&p1=43)).
+Regular meetings are held for 60 minutes on Thursdays at 10am US Eastern (see [time converter for other times](http://www.timeanddate.com/worldclock/fixedtime.html?msg=OSLC+Core+TC+meeting&iso=20140109T10&p1=43)).
 
 See [OSLC Domains TC Calendar](https://www.oasis-open.org/apps/org/workgroup/oslc-domains/calendar.php)
 
