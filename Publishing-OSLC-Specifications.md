@@ -19,10 +19,10 @@ The published files have to follow the OASIS naming directives:
 
 * title: OSLC Core
 * partNumber: from the title of the multi-part specifications
-* shortName: oslc-core
+* shortName: oslc-domains
 * specStatus: CSPRD
 * oslcVersion: 3.0
-* revision: 02
+* revision: 01
 
 A complete set of all multi-specification parts are required for CSPRD with the appropriate file names:
 
@@ -34,7 +34,9 @@ A complete set of all multi-specification parts are required for CSPRD with the 
 
 ## Publishing a CSPRD Revision
 
-The first step is to make and commit specific edits to the ReSpec source documents in preparation for generating the published work products. Do any SVN Edits to move from CSPRD01 to CSPRD02:
+The first step is to make and commit specific edits to the ReSpec source documents in preparation for generating the published work products:
+
+[ ] Make sure the respecConfig has attribute class='remove'
 
 [ ] Change specStatus to the appropriate status based on the document state: "CSD", "CSPRD" or "CS"
 
@@ -52,100 +54,59 @@ The first step is to make and commit specific edits to the ReSpec source documen
 
 [ ] Fix latestVersion URI to not include the part label and name in the URL path prefix.
 
-## Copy the GitHub resources to the publish folder
 
-[ ] Create a "publish" OASIS OSLC Domains Published/{domain}/csprd{revision} folder to contain the deliverables - this will contain the delivered zip files, e.g., OASIS OSLC Domains Published/cm/csprd01. This is the working folder for creating the published documents, and will eventually be zipped and sent to OASIS to be published in the documents repository.
+## For each multi-part specification:
 
-[ ] Copy the GitHub source for the specification folders into the publish folder. This includes all the files referenced in the specification:
-* spec/contexts
-* spec/images
-* spec/schema
-* spec/shapes
-* spec/vocab
-
-## For each specification:
-
-All URLs in the published HTML file will need to be changed from GitHub URIs to what they will be when published into the OASIS document repository. These URIs must follow the OASIS naming directives. OASIS only publishes the HTML and PDF files, not the ReSpec source which remains in GitHub only.
-
-Note: multi-part specifications have additional naming conventions for the specification parts.
+All URLs in the published HTML file will need to be changed from GitHub or relative URIs to what they will be when published into the OASIS document repository. These URIs must follow the OASIS naming directives. OASIS only publishes the HTML and PDF files, not the ReSpec source which remains in GitHub only.
 
 ## Create the published HTML
 
 [ ] Run ReSpec on each of the ReSpec source files and capture the resulting generated HTML
 
-1. Open the .html source file
-1. Click on ReSpec Button and select Save Snapshot
+1. Open the .html source file with Firefox
+1. Click on ReSpec Button and select `Save Snapshot`
 1. Select Open in Firefox (ReSpec save option doesn’t provide an option for selecting the file name)
-1. Save Page As… using the OASIS naming conventions. For example:
-  * change-management-spec.html —> change-management/oslc-domains-v2.1-csprd01-change-management.html
-  * requirements-management-spec.html —> requirements-management/oslc-domains-v2.1-csprd01-requirements-management.html
+1. Save Page As… using the [OASIS Naming Directives](http://docs.oasis-open.org/specGuidelines/ndr/namingDirectives.html). 
+  * Specification: `[WP-abbrev]-[version-id]-[stage-abbrev][revisionNumber].[ext]`
+  * Multi-part Specification: `[WP-abbrev]-[version-id]-[stage-abbrev][revisionNumber]-[partNumber]-[partName].[ext]`
 
-Note: Bibliography and additional artifact links use the folder and component stage names since they are other components that go with the specification
+For example:
+  * change-mgt-spec.html —> oslc-domains-v2.1-csprd01-part1-change-mgt.html
+  * change-mgt-resources.html —> oslc-domains-v2.1-csprd01-part2-change-mgt-resources.html
+  * requirements-management-spec.html —> oslc-domains-v2.1-csprd01-requirements-management.html
 
-[ ] URIs that need to be replaced:
+Note: Bibliography and additional artifact links use the folder and component stage names since they are other components that go with the specification.
 
-1. oslc-core.html:
-  * href=".*/oslc-core.html —> href="http://docs.oasis-open.org/oslc-core/oslc-core/v3.0/csprd02/part1-overview/oslc-core-v3.0-csprd02-part1-overview.html
-  * ">http.*/oslc-core.html< —> ">http://docs.oasis-open.org/oslc-core/oslc-core/v3.0/csprd02/part1-overview/oslc-core-v3.0-csprd02-part1-overview.html<
-  * ">oslc-core.html< —> ">http://docs.oasis-open.org/oslc-core/oslc-core/v3.0/csprd02/part1-overview/oslc-core-v3.0-csprd02-part1-overview.html<
- 1. discovery.html:
-  * href=".*/discovery.html —> href="http://docs.oasis-open.org/oslc-core/oslc-core/v3.0/csprd02/part2-discovery/oslc-core-v3.0-csprd02-part2-discovery.html
-  * ">.*discovery.html< —> ">http://docs.oasis-open.org/oslc-core/oslc-core/v3.0/csprd02/part2-discovery/oslc-core-v3.0-csprd02-part2-discovery.html<
-1. resource-preview.html —>
-  * href=".*/resource-preview.html —> href="http://docs.oasis-open.org/oslc-core/oslc-core/v3.0/csprd02/part3-resource-preview/oslc-core-v3.0-csprd02-part3-resource-preview.html
-  * ">.*resource-preview.html< —> ">http://docs.oasis-open.org/oslc-core/oslc-core/v3.0/csprd02/part3-resource-preview/oslc-core-v3.0-csprd02-part3-resource-preview.html<
-1. dialogs.html —>
-  * href=".*/dialogs.html —> href="http://docs.oasis-open.org/oslc-core/oslc-core/v3.0/csprd02/part4-delegated-dialogs/oslc-core-v3.0-csprd02-part4-delegated-dialogs.html
-  * ">.*dialogs.html< —> ">http://docs.oasis-open.org/oslc-core/oslc-core/v3.0/csprd02/part4-delegated-dialogs/oslc-core-v3.0-csprd02-part4-delegated-dialogs.html<
-1. attachments.html —>
-  * href=".*/attachments.html —> href="http://docs.oasis-open.org/oslc-core/oslc-core/v3.0/csprd02/part5-attachments/oslc-core-v3.0-csprd02-part5-attachments.html
-  * ">.*attachments.html< —> ">http://docs.oasis-open.org/oslc-core/oslc-core/v3.0/csprd02/part5-attachments/oslc-core-v3.0-csprd02-part5-attachments.html<
-1. resource-shape.html —>
-  * href=".*/resource-shape.html —> href="http://docs.oasis-open.org/oslc-core/oslc-core/v3.0/csprd02/part6-resource-shape/oslc-core-v3.0-csprd02-part6-resource-shape.html
-  * ">.*resource-shape.html< —> ">http://docs.oasis-open.org/oslc-core/oslc-core/v3.0/csprd02/part6-resource-shape/oslc-core-v3.0-csprd02-part6-resource-shape.html<
-1. core-vocab.html —>
-  * href=".*/core-vocab.html —> href="http://docs.oasis-open.org/oslc-core/oslc-core/v3.0/csprd02/part7-core-vocabulary/oslc-core-v3.0-csprd02-part7-core-vocabulary.html.html
-  * ">.*core-vocab.html< —> ">http://docs.oasis-open.org/oslc-core/oslc-core/v3.0/csprd02/part7-core-vocabulary/oslc-core-v3.0-csprd02-part7-core-vocabulary.html<
-1. Search for any remaining references to https://tools.oasis-open.org/version-control/svn/oslc-core/trunk/specs/
+URIs that need to be replaced:
 
-[ ] The Previous versions: should reference CSPRD01 URIs., and these include two links, one for the HTML and one for the PDF - simply copy the content following "This version:" in CSPRD01 to "Previous version:" in CSPRD02:
+[ ] This Version:
 
-* oslc-core.html: prevED: "http://docs.oasis-open.org/oslc-core/oslc-core/v3.0/csprd01/part1-overview/oslc-core-v3.0-csprd01-part1-overview.html"
-* discovery.html: prevED: "http://docs.oasis-open.org/oslc-core/oslc-core/v3.0/csprd01/part2-discovery/oslc-core-v3.0-csprd01-part2-discovery.html"
-* resource-preview.html: prevED: "http://docs.oasis-open.org/oslc-core/oslc-core/v3.0/csprd01/part3-resource-preview/oslc-core-v3.0-csprd01-part3-resource-preview.html"
-* dialogs.html: prevED: "http://docs.oasis-open.org/oslc-core/oslc-core/v3.0/csprd01/part4-delegated-dialogs/oslc-core-v3.0-csprd01-part4-delegated-dialogs.html"
-* attachments.html: prevED: "http://docs.oasis-open.org/oslc-core/oslc-core/v3.0/csprd01/part5-attachments/oslc-core-v3.0-csprd01-part5-attachments.html"
-* resource-shape: prevED: "http://docs.oasis-open.org/oslc-core/oslc-core/v3.0/csprd01/part6-resource-shape/oslc-core-v3.0-csprd01-part6-resource-shape.html"
-* core-vocab.html: prevED: "http://docs.oasis-open.org/oslc-core/oslc-core/v3.0/csprd01/part7-core-vocabulary/oslc-core-v3.0-csprd01-part7-core-vocabulary.html"
 
-[ ] "Latest version:" is a URL that is linked to whatever the latests published version is. Latest version URIs do not have the stage folder names (csprd01), or stage component in the file name, this is a sym link to a file created by OASIS: http://docs.oasis-open.org/oslc-domains/oslc-domains/v2.1/oslc-domains-v2.1-change-management.html. Also include a link to the PDF file on a separate line. 
+[ ] Previous versions: should reference the previously published specification URIs (e.g., CSPRD01 when publishing CSPRD02), and these include two links, one for the HTML and one for the PDF - simply copy the content following "This version:" in CSPRD01 to "Previous version:" in CSPRD02:
 
-[ ] Remove section "Latest editor’s draft:"
+[ ] "Latest version:" is a URL that is linked to whatever the latests published version is. Latest version URIs do not have the stage folder names (csprd01), or stage component in the file name, this is a sym link to a file created by OASIS: http://docs.oasis-open.org/oslc-domains/oslc-domains/v2.1/oslc-domains-v2.1-part1change-mgt.html. Also include a link to the PDF file on a separate line. Change "Latest versions:" to "Latest version:"
 
-[ ] Citation format: Edit the URL to remove include the stage name (csprd02) from the folder and file name for the Latest version: URL (two places)
+[ ] Remove section "Latest editor’s draft:" if any, editor drafts are never published.
 
-[ ] fix the redundant trailing comma and space at the end of the lists of terms in the vocabulary HTML page (fixed in updated ReSpec 0.3.1)
+[ ] Citation format: Edit the URL to remove include the stage name (e.g., csprd01) from the folder and file name for the Latest version: URL (two places)
 
-[ ] Fix the @base URI in the *.ttl shapes files: <https://tools.oasis-open.org/version-control/svn/oslc-core/trunk/specs/
+[ ] If needed, fix the @base URI in the *.ttl shapes files: <https://tools.oasis-open.org/version-control/svn/oslc-core/trunk/specs/
 
-[ ] Change "OSLC Core Version 3.0: Link Guidance," to "OSLC Core Version 3.0: Link Guidance. Work in progress. Current draft:", similar changes to any relatedWork if any.
+[ ] Fix CSPRD stage label generated by ReSpec for CSPRD change: Committee Specification Draft 02 Committee Specification Public Review Draft 01 to: Committee Specification Draft 01 / Public Review Draft 01
 
-[ ] Fix CSPRD stage label generated by ReSpec for CSPRD change: Committee Specification Draft 02 Committee Specification Public Review Draft 02 to: Committee Specification Draft 02 / Public Review Draft 02
-
- . <h2 id="subtitle">Committee Specification Draft 02  /<br>Public Review Draft 01</h2>
+ . <h2 id="subtitle">Committee Specification Draft 01  /<br>Public Review Draft 01</h2>
 
 [ ] Verify the results are formatted correctly in a number of browsers to see if there are HTML generation issues, verify all links
 
 ## Create the published PDF
-Use Adobe Acrobat.
+
+Use Adobe Acrobat with the Firefox plugin to generate the PDF files from the completed HTML files.
 
 [ ] Use Adobe Acrobat to edit the PDF files to add the page footers that includes the TC vote date and extra page breaks
 
 [ ] Verify the formatting and links HTML print to PDF file supports generation of left, middle and right page headers and footers, but it is not flexible enough to support OASIS footer format, and Acrobat does not recognize these as footers to edit, so they have to be deleted: oslc-core-v3.0-csprd02-part1-overview Standards Track Work Product Copyright © OASIS Open 2017. All Rights Reserved. 05 January 2017
 
 [ ] Under Additional artifacts, it looks like the folders /contexts/, /schema/, and /vocab/ should be listed too, right? They are related machine readable files. So, for example: * JSON schema: http://docs.oasis-open.org/oslc-core/oslc-core/v3.0/csd01/schema/Compact-schema.json <jra>The vocabulary and shapes files vocab/* and shapes/* are actually published at open-services.net/ns as these must be referenced from the OSLC namespaces. These files are also published as HTML included in the other parts, so it would be somewhat redundant to include them as additional artifacts. The JSON schema is generally not intended to be read and would likely be seen as noise to reviewers.</jra>
-
-[ ] If possible, in the PDF, could you put a page break before the Notices section, the Table of Contents section, and each of the level 1 headings? <jra>You cannot treat Acrobat as a word processor. But you can duplicate a page and crop the bottom on one page and the top of the other. The problem is there will be no reflowing of the rest of the document. So this is not easily possible. I did not do  this in csprd01</jra>
 
 ### Generate PDF
  1. Open HTML file in Firefox and use Adobe Acrobat DC - Create PDF add-on to generate the PDF file
@@ -156,17 +117,14 @@ Use Adobe Acrobat.
 Firefox Adobe Acrobat DC - Create PDF plugin works correctly and opens the PDF in Adobe Acrobat for subsequent footer editing.
 
 ### Page Footer format
-oslc-domains-v3.0-csprd01-change-management
+oslc-domains-v3.0-csprd01-part1-change-mgt
 
 Standards Track Work Product
 
 Copyright © OASIS Open 2017. All Rights Reserved.
 
-05 January 2017
+09 September 2017
 
-CSPRD Footer Names:
-
- * oslc-change-management-v3.0-csprd01-overview
 
 # Finishing Up
 [ ] Check everything in
@@ -178,11 +136,8 @@ CSPRD Footer Names:
 [ ] Update as needed, send final csprd01.zip to Chet.
 
 # Issues
-[ ] Content that should have been removed by ReSpec for discovery.html seems to appear in some of the generated HTML files. Looks like this didn’t get translated properly or is duplicated? The respecConfig was missing attribute class='remove'
 
-[ ] Similar problem with resource-shape.html discovery
-
-[ ] @context and @base properties in example JSONLD files use GitHub URIs. Its not clear where these should go - possibly on OASIS with a consistent sym link to the file, or open-services.net with the namespaces someplace. Or we could leave it as it is since the SVN repository is publicly accessible. This would be the simplest approach.
+[ ] @context and @base properties in example JSONLD files use GitHub URIs. Its not clear where these should go - possibly on OASIS with a consistent sym link to the file, or open-services.net with the namespaces some place. Or we could leave it as it is since the GitHub repository is publicly accessible. This would be the simplest approach.
 
 [ ] Supporting Documents - Committee Notes, are these being published or just referenced from GitHub? For now, just reference from GitHub. Can a CSD or even OASIS Standard reference a committee note working draft?
 
