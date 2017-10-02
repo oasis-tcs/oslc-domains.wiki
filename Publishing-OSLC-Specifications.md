@@ -58,6 +58,8 @@ For example: http://docs.oasis-open.org/oslc-domains/cm/v3.0/oslc-domains-v3.0-p
 
 [ ] Update the preVersion value to refer to the previously published document if any (including documents at open-services.net)
 
+[ ] The additionalArtifacts: href: property should be the same URI as the thisVersion: URI.
+
 [ ] Remove the edDraftURI: field
 
 ## Create the published HTML
