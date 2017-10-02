@@ -36,7 +36,7 @@ A complete set of all multi-specification parts are required for CSPRD with the 
 
 The first step is to make and commit specific edits to the ReSpec source documents in preparation for generating the published work products:
 
-[ ] Make sure the respecConfig has attribute class='remove'
+[ ] Make sure the respec-oasis-common.js and respecConfig scripts have attribute class='remove'
 
 [ ] Change specStatus to the appropriate status based on the document state: "CSD", "CSPRD" or "CS"
 
