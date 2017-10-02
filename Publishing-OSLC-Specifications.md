@@ -71,8 +71,8 @@ All URLs in the published HTML file will need to be changed from GitHub or relat
   * Multi-part Specification: `[WP-abbrev]-[version-id]-[stage-abbrev][revisionNumber]-[partNumber]-[partName].[ext]`
 
 For example:
-  * change-mgt-spec.html —> oslc-domains-v2.1-csprd01-part1-change-mgt.html
-  * change-mgt-resources.html —> oslc-domains-v2.1-csprd01-part2-change-mgt-resources.html
+  * change-mgt-spec.html —> oslc-domains-v3.0-csprd01-part1-change-mgt.html
+  * change-mgt-resources.html —> oslc-domains-v3.0-csprd01-part2-change-mgt-resources.html
   * requirements-management-spec.html —> oslc-domains-v2.1-csprd01-requirements-management.html
 
 Note: Bibliography and additional artifact links use the folder and component stage names since they are other components that go with the specification.
