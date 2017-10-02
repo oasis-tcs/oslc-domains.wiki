@@ -80,13 +80,13 @@ For example:
 
 Note: Bibliography and additional artifact links use the folder and component stage names since they are other components that go with the specification.
 
-Edit the generated HTML:
+## Edit the generated HTML
 
 [ ] Rename Latest versions: to Latest version:
 
 [ ] Switch the order of latest and previous version, the references should be This version, Previous version, Latest version. 
 
-[ ] For This version, Previous version, Latest Version and the Citation format, add a second link to the pdf file. The URL is the same except change .html to .pdf
+[ ] For This version, Previous version, Latest Version and the Citation format, add a second link to the pdf file. The URL is the same except change .html to .pdf. At the end of the HTML </a> add a <br>, copy the the whole HTML anchor element, paste after the <br> and change .html to .pdf.
 
 [ ] Verify the results are formatted correctly in a number of browsers to see if there are HTML generation issues, verify all links
 
