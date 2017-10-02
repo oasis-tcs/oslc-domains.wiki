@@ -80,13 +80,13 @@ For example:
 
 Note: Bibliography and additional artifact links use the folder and component stage names since they are other components that go with the specification.
 
-URIs that need to be replaced:
+Edit the generated HTML:
 
 [ ] Rename Latest versions: to Latest version:
 
-[ ] Switch the order of latest and previous version, the references should be This version, Previous version, Latest version; 
+[ ] Switch the order of latest and previous version, the references should be This version, Previous version, Latest version. 
 
-[ ] If needed, fix the @base URI in the *.ttl shapes files: <https://tools.oasis-open.org/version-control/svn/oslc-core/trunk/specs/
+[ ] For This version, Previous version, Latest Version and the Citation format, add a second link to the pdf file. The URL is the same except change .html to .pdf
 
 [ ] Verify the results are formatted correctly in a number of browsers to see if there are HTML generation issues, verify all links
 
@@ -135,6 +135,13 @@ Copyright © OASIS Open 2017. All Rights Reserved.
 
 ## Possible ReSpec Updates
 
-[ ] Change the text generated for any relatedWork elements from title, to title. Work in progress. Current draft: For example: Related work: This specification is related to: * OSLC Core Version 3.0: Link Guidance. Work in progress. Current draft: https://tools.oasis-open.org/version-control/svn/oslc-core/trunk/supporting-docs/link-guidance.html instead of: Related work: This specification is related to: * OSLC Core Version 3.0: Link Guidance, https://tools.oasis-open.org/version-control/svn/oslc-core/trunk/supporting-docs/link-guidance.html
+[ ] Change the text generated for any relatedWork elements from title, to title. Work in progress. Current draft: 
+
+For example: 
+Related work: This specification is related to: OSLC Core Version 3.0: Link Guidance. Work in progress. Current draft: https://tools.oasis-open.org/version-control/svn/oslc-core/trunk/supporting-docs/link-guidance.html 
+instead of: 
+Related work: This specification is related to: * OSLC Core Version 3.0: Link Guidance, https://tools.oasis-open.org/version-control/svn/oslc-core/trunk/supporting-docs/link-guidance.html
 
 [ ] Change Latest versions: to Latest version:
+
+[ ] Switch the order of latest and previous version, the references should be This version, Previous version, Latest version.
