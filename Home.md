@@ -42,15 +42,15 @@ The document maintenance work required to migrate these specifications is more o
 
 1. Instantiating the [OASIS-ReSpec-Template.html](https://github.com/oasis-tcs/oslc-domains/blob/master/templates/OASIS-ReSpec-Template.html) in the proper folder in the [GitHub repository](https://github.com/oasis-tcs/oslc-domains)
 1. Modifying the template place holders for the target document:
-  * domain-name: replace with your specification's OSLC domain name (e.g., Change Management)
-  * domain-short-name: replace with your specification's short name (e.g., cm)
-  * Update the editors as needed
-  * Add any localBiblio entries for the references in the open-services.net specification. Mark normative references with \[\[!{key}\]\] (e.g., \[\[!OSLCCore3\]\])
-  * Following the structure of the ReSpec template, copy the applicable content from the open-services.net specification to the abstract, introduction, terminology, concepts and base requirement sections
-  * Copy the rest of the contents of the open-services.net specification to appropriate new sections in the migrated document following the ReSpec conventions for normative and non-normative sections, subsections and examples. See the [Change Management](https://github.com/oasis-tcs/oslc-domains/blob/master/cm/change-mgt.html) specification for examples on how to format these document elements.
-  * Add any Additional artifacts if the document is a multi-part specification.
-  * Include the div sections that format and include the domain vocabulary and resource shapes in the appropriate Vocabulary Terms and Resource Constraints sections. The vocabulary and shapes documents (.ttl files) will be provided for you.
-  * Update the Participants names in the Acknowledgements section
+    * domain-name: replace with your specification's OSLC domain name (e.g., Change Management)
+    * domain-short-name: replace with your specification's short name (e.g., cm)
+    * Update the editors as needed
+    * Add any localBiblio entries for the references in the open-services.net specification. Mark normative references with \[\[!{key}\]\] (e.g., \[\[!OSLCCore3\]\])
+    * Following the structure of the ReSpec template, copy the applicable content from the open-services.net specification to the abstract, introduction, terminology, concepts and base requirement sections
+    * Copy the rest of the contents of the open-services.net specification to appropriate new sections in the migrated document following the ReSpec conventions for normative and non-normative sections, subsections and examples. See the [Change Management](https://github.com/oasis-tcs/oslc-domains/blob/master/cm/change-mgt.html) specification for examples on how to format these document elements.
+    * Add any Additional artifacts if the document is a multi-part specification.
+    * Include the div sections that format and include the domain vocabulary and resource shapes in the appropriate Vocabulary Terms and Resource Constraints sections. The vocabulary and shapes documents (.ttl files) will be provided for you.
+    * Update the Participants names in the Acknowledgements section
 1. Use ReSpec to render the HTML document and check for any ReSpec or HTML errors, fixing as needed
 
 All specifications use [ReSpec](https://github.com/w3c/respec/wiki) to generate the specification document from JavaScript objects and XML tags in the specification documents. The easiest way to edit these documents is to use a text editor that understands HTML tags (e.g., can do syntax highlighting, automatically add end tags, etc.), supports spell check, and word wrap. On Mac OS X, Sublime Text or the eclipse HTML editor are good options. On Windows, NotePad++ or the eclipse HTML editor work well.
