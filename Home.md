@@ -34,6 +34,33 @@ Title | Status | Date of last status change | Editor | Reviewers
 ## How to submit review comments
 At this stage in our development it is critical that all TC members review the documents and provide feedback in a timely fashion. The preferred approach is to submit review comments by email to the core committee [email list](mailto:oslc-core@lists.oasis-open.org).
 
+# Developing OASIS OSLC Domain Specifications
+
+The [OSLC Domains TC Charter](https://www.oasis-open.org/committees/tc_home.php?wg_abbrev=oslc-domains) is to migrate the current open-servcies.net OSLC specifications to OASIS Standards as a document maintenance activity. That is, the open-services.net documents will be edited to conform to OASIS specification formats and naming conventions, without changing anything in the specification that would impact existing implementations. As a result, existing implementations can be used as "Statements of Use" required to move from OASIS Committee Specification to OASIS Standard. This will limit the time and effort required to migrate these specifications so that all OSLC specifications will be managed and governed by OASIS.
+
+The document maintenance work required to migrate these specifications is more or less the same for each of the listed documents and consists of:
+
+1. Instantiating the [OASIS-ReSpec-Template.html](https://github.com/oasis-tcs/oslc-domains/blob/master/templates/OASIS-ReSpec-Template.html) in the proper folder in the [GitHub repository](https://github.com/oasis-tcs/oslc-domains)
+1. Modifying the template place holders for the target document:
+  * domain-name: replace with your specification's OSLC domain name (e.g., Change Management)
+  * domain-short-name: replace with your specification's short name (e.g., cm)
+  * Update the editors as needed
+  * Add any localBiblio entries for the references in the open-services.net specification. Mark normative references with \[\[!{key}\]\] (e.g., \[\[!OSLCCore3\]\])
+  * Following the structure of the ReSpec template, copy the applicable content from the open-services.net specification to the abstract, introduction, terminology, concepts and base requirement sections
+  * Copy the rest of the contents of the open-services.net specification to appropriate new sections in the migrated document following the ReSpec conventions for normative and non-normative sections, subsections and examples. See the [Change Management](https://github.com/oasis-tcs/oslc-domains/blob/master/cm/change-mgt.html) specification for examples on how to format these document elements.
+  * Add any Additional artifacts if the document is a multi-part specification.
+  * Include the div sections that format and include the domain vocabulary and resource shapes in the appropriate Vocabulary Terms and Resource Constraints sections. The vocabulary and shapes documents (.ttl files) will be provided for you.
+  * Update the Participants names in the Acknowledgements section
+  * Use ReSpec to render the HTML document and check for any ReSpec or HTML errors, fixing as needed
+
+All specifications use [ReSpec](https://github.com/w3c/respec/wiki) to generate the specification document from JavaScript objects and XML tags in the specification documents. The easiest way to edit these documents is to use a text editor that understands HTML tags (e.g., can do syntax highlighting, automatically add end tags, etc.), supports spell check, and word wrap. On Mac OS X, Sublime Text or the eclipse HTML editor are good options. On Windows, NotePad++ or the eclipse HTML editor work well.
+
+If you don't know how to format something, or are having problems with ReSpec errors or incorrect formatting, use the [Change Management](https://github.com/oasis-tcs/oslc-domains/blob/master/cm/change-mgt.html) specification as a guide on proper use of HTML elements and ReSpec. This is the most recently migrated specification.
+
+All the OSLC Domains TC specifications are managed in a [GitHub repository](https://github.com/oasis-tcs/oslc-domains). You can use the git command line interface or [GitHub Desktop](https://desktop.github.com) to clone the repository, commit and synchronize your changes. 
+
+Raise any issues you want the TC to address using [GitHub Issues](https://github.com/oasis-tcs/oslc-domains/issues) for the OASIS Domains TC.
+
 # Publishing OASIS OSLC Domain Specifications
 
 [ReSpec](https://github.com/w3c/respec/wiki) is used to develop the OASIS OSLC Domain specifications. However, OASIS has specific formatting requirements for specifications published to their document library. These specific formatting details are not yet handled by ReSpec and require manual publishing steps. See [[Publishing OSLC Specifications]] for the detailed publishing steps.
