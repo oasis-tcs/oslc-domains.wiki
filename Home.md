@@ -61,6 +61,18 @@ All the OSLC Domains TC specifications are managed in a [GitHub repository](http
 
 Raise any issues you want the TC to address using [GitHub Issues](https://github.com/oasis-tcs/oslc-domains/issues) for the OASIS Domains TC.
 
+## Useful Specification Editing Hints
+
+Editing the HTML documents in a text editor is easier if you enable spell checking and word wrap. For Sublime Text, use View > Spell Check and View > Word Wrap > Automatic.
+
+Example text that includes embedded RDF/XML, XML or HTML source needs to be encoded inside HTML pre elements. For Sublime Text, select the text that needs to be encoded, do Shift-CMD-P and type en to scroll to the Hasher:Entity Encode command. Press return to encode the selected section.
+
+Use the [Specref](https://github.com/tobie/specref) API to get bibliographic specification references. Normative references are marked as \[\[!label\]\].
+
+In the respecConfig, localBiblio, the authors field must be an array even if there’s only one author.
+
+Master citation lists for [IETF RFCs](http://docs.oasis-open.org/templates/ietf-rfc-list/ietf-rfc-list.html) and [W3C Recommendations](http://docs.oasis-open.org/templates/w3c-recommendations-list/w3c-recommendations-list.html), updated for the Spring quarter, are available. As a reminder, these lists are prepared by the TAB quarterly to help OASIS editors include current IETF and W3C citations in the working drafts they are authoring. The citations are presented in each organization's requested format. Just seach, copy and paste into the references section of the document. 
+
 # Publishing OASIS OSLC Domain Specifications
 
 [ReSpec](https://github.com/w3c/respec/wiki) is used to develop the OASIS OSLC Domain specifications. However, OASIS has specific formatting requirements for specifications published to their document library. These specific formatting details are not yet handled by ReSpec and require manual publishing steps. See [[Publishing OSLC Specifications]] for the detailed publishing steps.
