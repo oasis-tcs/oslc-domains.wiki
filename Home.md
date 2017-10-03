@@ -51,7 +51,7 @@ The document maintenance work required to migrate these specifications is more o
   * Add any Additional artifacts if the document is a multi-part specification.
   * Include the div sections that format and include the domain vocabulary and resource shapes in the appropriate Vocabulary Terms and Resource Constraints sections. The vocabulary and shapes documents (.ttl files) will be provided for you.
   * Update the Participants names in the Acknowledgements section
-  * Use ReSpec to render the HTML document and check for any ReSpec or HTML errors, fixing as needed
+1. Use ReSpec to render the HTML document and check for any ReSpec or HTML errors, fixing as needed
 
 All specifications use [ReSpec](https://github.com/w3c/respec/wiki) to generate the specification document from JavaScript objects and XML tags in the specification documents. The easiest way to edit these documents is to use a text editor that understands HTML tags (e.g., can do syntax highlighting, automatically add end tags, etc.), supports spell check, and word wrap. On Mac OS X, Sublime Text or the eclipse HTML editor are good options. On Windows, NotePad++ or the eclipse HTML editor work well.
 
