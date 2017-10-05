@@ -48,15 +48,17 @@ The first step is to make and commit specific edits to the ReSpec source documen
 
 [ ] Update the Change History to summarize the changes in this revision, e.g., the changes between revision 01 and 02.
 
-[ ] Set thisVersion: to the URL to the published OASIS document URI using OASIS Naming Directives](http://docs.oasis-open.org/specGuidelines/ndr/namingDirectives.html):
+[ ] Set thisVersion: to the URL to the published OASIS document URI using [OASIS Naming Directives](http://docs.oasis-open.org/specGuidelines/ndr/namingDirectives.html):
 
-For example: http://docs.oasis-open.org/oslc-domains/cm/v3.0/part1-change-mgt/oslc-domains-v3.0-part1-change-mgt.html
+For example: http://docs.oasis-open.org/oslc-domains/cm/v3.0/csprd01/part1-change-mgt/cm-v3.0-csprd01-part1-change-mgt.html
 
 [ ] Set latestVersion: to the sym link used when OASIS publishes the specifications, not the link to the document in GitHub. This URL doesn’t change and setting it in the source eliminates the need to edit it when publishing.
 
-For example: http://docs.oasis-open.org/oslc-domains/cm/v3.0/oslc-domains-v3.0-part1-change-mgt.html
+For example: http://docs.oasis-open.org/oslc-domains/cm/v3.0/cm-v3.0-part1-change-mgt.html
 
-[ ] Update the preVersion value to refer to the previously published document if any (including documents at open-services.net)
+[ ] Update the preVersion value to refer to the previously published OASIS document if any. Use N/A if there was no previously published OASIS document.
+
+[ ] Including references to open-services.net specification documents in a relatedWork element in the respecConfig. 
 
 [ ] The additionalArtifacts: href: property should be the same URI as the thisVersion: URI.
 
@@ -76,17 +78,13 @@ For each multi-part document making up the complete specification:
   * Multi-part Specification: `[WP-abbrev]-[version-id]-[stage-abbrev][revisionNumber]-[partNumber]-[partName].[ext]`
 
 For example:
-  * change-mgt-spec.html —> oslc-domains-v3.0-csprd01-part1-change-mgt.html
-  * change-mgt-resources.html —> oslc-domains-v3.0-csprd01-part2-change-mgt-resources.html
-  * requirements-management-spec.html —> oslc-domains-v2.1-csprd01-requirements-management.html
+  * change-mgt-spec.html —> cm-v3.0-csprd01-part1-change-mgt.html
+  * change-mgt-vocab.html —> cm-v3.0-csprd01-part2-change-mgt-vocab.html
+  * requirements-management-spec.html —> rm-v2.1-csprd01-requirements-management.html
 
 Note: Bibliography and additional artifact links use the folder and component stage names since they are other components that go with the specification.
 
 ## Edit the generated HTML
-
-[ ] Rename Latest versions: to Latest version:
-
-[ ] Switch the order of latest and previous version, the references should be This version, Previous version, Latest version. 
 
 [ ] For This version, Previous version, and Latest Version, add a second link to the pdf file. The URL is the same except change .html to .pdf. At the end of the HTML </a> add a <br>, copy the the whole HTML anchor element, paste after the <br> and change .html to .pdf.
 
