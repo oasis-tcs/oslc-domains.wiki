@@ -92,7 +92,7 @@ Note: Bibliography and additional artifact links use the folder and component st
 
 ## Create the published PDF
 
-Use Adobe Acrobat with the Firefox plugin to generate the PDF files from the completed HTML files.
+Use Adobe Acrobat with the Firefox plugin to generate the PDF files from the completed HTML files. Another potential option is described in https://www.nickvahalik.com/blog/finally-html-pdf-workflow-works.
 
 [ ] Use Adobe Acrobat to edit the PDF files to add the page footers that includes the TC vote date and extra page breaks
 
