@@ -86,6 +86,13 @@ Note: Bibliography and additional artifact links use the folder and component st
 
 ## Edit the generated HTML
 
+[ ] Copy the source for the oslc-styles.css, table_styles.css and definition-styles from the styles folder to the Firefox generated *_files folder.
+
+[ ] Copy any impages used by the specification document from the source folder to the Firefox generated *_files folder.
+
+[ ] Remove the hyperlink for Previous edition: N/A if any.
+
+[ ] Change "(this document)</span>" to "</span> (this document)" so that it is not italicized.
 [ ] For This version, Previous version, and Latest Version, add a second link to the pdf file. The URL is the same except change .html to .pdf. At the end of the HTML </a> add a <br>, copy the the whole HTML anchor element, paste after the <br> and change .html to .pdf.
 
 [ ] Verify the results are formatted correctly in a number of browsers to see if there are HTML generation issues, verify all links
