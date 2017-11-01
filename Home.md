@@ -10,7 +10,7 @@ TC Private:[Private OSLC Core TC](https://www.oasis-open.org/apps/org/workgroup/
 
 # Working Documents
 
-The first set of 8 documents has been submitted to OASIS for review as a multi-document set. While we wait for the reviews to be done we have picked up a new document. This one will be submitted separately for review at some point in the future.
+The first set of documents has been submitted to OASIS for review as a multi-document set. While we wait for the reviews to be done we have picked up a new document. This one will be submitted separately for review at some point in the future.
 
 Title | Status | Date of last status change | Editor | Reviewers
 ----- | ------ | ------ | ------------ | ---------------------------
