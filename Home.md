@@ -15,12 +15,12 @@ The first set of documents has been submitted to OASIS for review as a multi-doc
 Title | Status | Date of last status change | Editor | Reviewers
 ----- | ------ | ------ | ------------ | ---------------------------
 [Architecture Management](http://htmlpreview.github.io/?https://github.com/oasis-tcs/oslc-domains/blob/master/am/architecture-management-spec.html) | WD | | Jim Amsden | Full TC 
-[Asset Management](http://htmlpreview.github.io/?https://github.com/oasis-tcs/oslc-domains/blob/master/asset/asset-management-spec.html) |  | |  | Full TC 
+[Asset Management](http://htmlpreview.github.io/?https://github.com/oasis-tcs/oslc-domains/blob/master/asset/asset-management-spec.html) |  | |  | Gray Bachelor 
 [Automation](http://htmlpreview.github.io/?https://github.com/oasis-tcs/oslc-domains/blob/master/auto/automation-spec.html) |  | |  | Full TC 
 [Change Management](http://htmlpreview.github.io/?https://github.com/oasis-tcs/oslc-domains/blob/master/cm/change-mgt.html) | WD | | Jim Amsden | ready for final TC review for CSD and CSPRD
 [Performance Monitoring](http://htmlpreview.github.io/?https://github.com/oasis-tcs/oslc-domains/blob/master/pm/performance-monitoring-spec.html) | | | | Full TC 
-[Quality Management](http://htmlpreview.github.io/?https://github.com/oasis-tcs/oslc-domains/blob/master/qm/quality-management-spec.html) |  | | Gray Bachelor | Full TC 
-[Requirements Management](http://htmlpreview.github.io/?https://github.com/oasis-tcs/oslc-domains/blob/master/rm/requirements-management-spec.html) | WD | | Mark Schulte | Full TC
+[Quality Management](http://htmlpreview.github.io/?https://github.com/oasis-tcs/oslc-domains/blob/master/qm/quality-management-spec.html) |  | | Gray Bachelor | Jad El-Khoury 
+[Requirements Management](http://htmlpreview.github.io/?https://github.com/oasis-tcs/oslc-domains/blob/master/rm/requirements-management-spec.html) | WD | | Mark Schulte | Ian Green
 
 ### States
  * Current primary reviewers **in bold**
