@@ -34,6 +34,15 @@ Title | Status | Date of last status change | Editor | Reviewers
 ## How to submit review comments
 At this stage in our development it is critical that all TC members review the documents and provide feedback in a timely fashion. The preferred approach is to submit review comments by email to the core committee [email list](mailto:oslc-core@lists.oasis-open.org).
 
+TC members should consider the following when reviewing these documents:
+
+1. Verify OASIS document formatting, and formatting vitality (HTML issues, section/subsection issues, etc.)
+2. Verify the Base Requirements section is correctly migrated from version 2.0: http://open-services.net/bin/view/Main/RmSpecificationV2
+3. Verify the appropriate document sections from the version 2.0 specification have been migrated to the appropriate sections in the 2.1 specification
+4. Verify the vocabulary and shapes are consistent with the HTML tables in the 2.0 specification
+5. Verify the overall structure, completeness and readability of the specification
+6. Ensure compatibility with OSLC core 2.0 and 3.0, and that no semantic or implementation dependent changes have been made in the 2.1 specification.
+
 # Developing OASIS OSLC Domain Specifications
 
 The [OSLC Domains TC Charter](https://www.oasis-open.org/committees/tc_home.php?wg_abbrev=oslc-domains) is to migrate the current open-servcies.net OSLC specifications to OASIS Standards as a document maintenance activity. That is, the open-services.net documents will be edited to conform to OASIS specification formats and naming conventions, without changing anything in the specification that would impact existing implementations. As a result, existing implementations can be used as "Statements of Use" required to move from OASIS Committee Specification to OASIS Standard. This will limit the time and effort required to migrate these specifications so that all OSLC specifications will be managed and governed by OASIS.
