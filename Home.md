@@ -4,6 +4,11 @@ Wiki pages are transient documents, so intermediate edits may not be saved.  TC 
 
 To view an HTML file in the GitHub repository, click on the HTML document and see it rendered as HTML source. The prepend http://htmlpreview.github.io/? in front of the URL in the browser address bar in order to access the document as HTML, and to process the ReSpec source.
 
+http://htmlpreview.github.io/? does not appear to work well with ReSpec to render vocabulary and resource shapes. The following URL works better than htmlpreview.github.io:
+
+    https://rawgit.com/oasis-tcs/oslc-domains/master/rm/requirements-management-vocab.html
+
+
 # TC Home Page
 Public: [Public OSLC Core TC](http://www.oasis-open.org/committees/oslc-domains/)
 TC Private:[Private OSLC Core TC](https://www.oasis-open.org/apps/org/workgroup/oslc-domains/)
