@@ -1,13 +1,6 @@
-NOTE: This wiki is provided by the [OASIS](http://www.oasis-open.org/) standards consortium as a collaborative tool for members of the [OASIS OCLS Domains Technical Committee](http://www.oasis-open.org/committees/oslc-core/) (Domains TC), who are permitted to post to these pages. As this is an official workspace of the TC, the [OASIS IPR Policy](http://www.oasis-open.org/who/intellectualproperty.php) and [other OASIS rules](http://www.oasis-open.org/who/policies_procedures.php) apply to its use.  To learn more about the work of the TC, send a comment, or join this effort, visit the [OASIS Lifecycle Integration Domains TC](http://www.oasis-open.org/committees/oslc-domains/) homepage.
+NOTE: This wiki is provided by the [OASIS](http://www.oasis-open.org/) standards consortium as a collaborative tool for members of the [OASIS OSLC Domains Technical Committee](http://www.oasis-open.org/committees/oslc-domains/) (Domains TC), who are permitted to post to these pages. As this is an official workspace of the TC, the [OASIS IPR Policy](http://www.oasis-open.org/who/intellectualproperty.php) and [other OASIS rules](http://www.oasis-open.org/who/policies_procedures.php) apply to its use.  To learn more about the work of the TC, send a comment, or join this effort, visit the Domains TC [home page](http://www.oasis-open.org/committees/oslc-domains/).
 
-Wiki pages are transient documents, so intermediate edits may not be saved.  TC members should move all permanent work and stable artifacts to the TC's [document repository](http://www.oasis-open.org/committees/documents.php?wg_abbrev=oslc-core), where the archival work product of the TC also can be viewed by the public.
-
-To view an HTML file in the GitHub repository, click on the HTML document and see it rendered as HTML source. The prepend http://htmlpreview.github.io/? in front of the URL in the browser address bar in order to access the document as HTML, and to process the ReSpec source.
-
-http://htmlpreview.github.io/? does not appear to work well with ReSpec to render vocabulary and resource shapes. The following URL works better than htmlpreview.github.io:
-
-    https://rawgit.com/oasis-tcs/oslc-domains/master/rm/requirements-management-vocab.html
-
+Wiki pages are transient documents, so intermediate edits may not be saved.  TC members should move all permanent work and stable artifacts to the TC's [document repository](http://www.oasis-open.org/committees/documents.php?wg_abbrev=oslc-domains), where the archival work product of the TC also can be viewed by the public.
 
 # TC Home Page
 Public: [Public OSLC Core TC](http://www.oasis-open.org/committees/oslc-domains/)
@@ -15,21 +8,24 @@ TC Private:[Private OSLC Core TC](https://www.oasis-open.org/apps/org/workgroup/
 
 # Working Documents
 
-The first set of documents has been submitted to OASIS for review as a multi-document set. While we wait for the reviews to be done we have picked up a new document. This one will be submitted separately for review at some point in the future.
+Some documents are being developed actively, while others are waiting to be assigned an editor. If you would like to contribute, please contact the [Domains TC](http://www.oasis-open.org/committees/oslc-domains/).
 
 Title | Status | Date of last status change | Editor | Reviewers
 ----- | ------ | ------ | ------------ | ---------------------------
-[Architecture Management](http://htmlpreview.github.io/?https://github.com/oasis-tcs/oslc-domains/blob/master/am/architecture-management-spec.html) | WD | | Jim Amsden | Full TC 
-[Asset Management](http://htmlpreview.github.io/?https://github.com/oasis-tcs/oslc-domains/blob/master/asset/asset-management-spec.html) |  | |  | Gray Bachelor 
-[Automation](http://htmlpreview.github.io/?https://github.com/oasis-tcs/oslc-domains/blob/master/auto/automation-spec.html) |  | |  | Full TC 
-[Change Management](http://htmlpreview.github.io/?https://github.com/oasis-tcs/oslc-domains/blob/master/cm/change-mgt.html) | WD | | Jim Amsden | ready for final TC review for CSD and CSPRD
-[Performance Monitoring](http://htmlpreview.github.io/?https://github.com/oasis-tcs/oslc-domains/blob/master/pm/performance-monitoring-spec.html) | | | | Full TC 
-[Quality Management](http://htmlpreview.github.io/?https://github.com/oasis-tcs/oslc-domains/blob/master/qm/quality-management-spec.html) |  | | Gray Bachelor | Jad El-Khoury 
-[Requirements Management](http://htmlpreview.github.io/?https://github.com/oasis-tcs/oslc-domains/blob/master/rm/requirements-management-spec.html) | WD | | Mark Schulte | Ian Green
+[Architecture Management](https://rawgit.com/oasis-tcs/oslc-domains/master/am/architecture-management-spec.html) | WD | | Jim Amsden | Full TC 
+[Change Management](https://rawgit.com/oasis-tcs/oslc-domains/master/cm/change-mgt.html
+) | WD | | Jim Amsden | ready for final TC review for CSD and CSPRD
+[Requirements Management](https://rawgit.com/oasis-tcs/oslc-domains/master/rm/requirements-management-spec.html) | WD | | Mark Schulte | Ian Green
+[Asset Management](https://rawgit.com/oasis-tcs/oslc-domains/master/asset/asset-management-spec.html) | M | |  | Gray Bachelor 
+[Automation](https://rawgit.com/oasis-tcs/oslc-domains/master/auto/automation-spec.html
+) | M | |  | Full TC 
+[Performance Monitoring](https://rawgit.com/oasis-tcs/oslc-domains/master/pm/performance-monitoring-spec.html) | M | | | Full TC 
+[Quality Management](https://rawgit.com/oasis-tcs/oslc-domains/master/qm/quality-management-spec.html) | M | | Gray Bachelor | Jad El-Khoury 
 
 ### States
+ * WD - Working draft has been reformatted to conform to OASIS requirements and is being actively edited actively
+ * M - Migrated from previous repository but not yet started
  * Current primary reviewers **in bold**
- * In progress - Document being edited
  * TC review in progress - Document ready for review, emphasis on primary reviewers but all TC members encouraged to review
  * Requires additional review - Primary reviews complete, all TC members encouraged to read through and provide any additional comments
  * TC review complete - Ready to vote as Committee Draft
