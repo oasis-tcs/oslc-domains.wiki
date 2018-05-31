@@ -59,6 +59,7 @@ The closing date of that ballot is also the date that will be on the published s
 - [ ] Once the TC vote closes (if its electronic) Request a Full Majority Vote to approve a Committee Specification Draft, Public Review Draft.  This requries:
 
 * Title and version of the CSD to be approved
+* TC mailing list: oslc-domains@lists.oasis-open.org
 * URL of comment resolution log
 * link to TC meeting minutes where the motion to approve passed (or link to approved electronic ballot) 
 
