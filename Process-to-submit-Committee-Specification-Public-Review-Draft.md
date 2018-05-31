@@ -4,7 +4,7 @@ Since the Domains TC is going to be managing a significant number of documents t
 
 The [OASIS Specification Lifecycle](http://docs.oasis-open.org/templates/TCHandbook/content/tcprocess/standardsapprovalprocess/specificationlifecycle.htm) consists of:
 
--[ ] [Working Draft](http://docs.oasis-open.org/templates/TCHandbook/content/tcprocess/standardsapprovalprocess/workingdraft.htm)
+-[] [Working Draft](http://docs.oasis-open.org/templates/TCHandbook/content/tcprocess/standardsapprovalprocess/workingdraft.htm)
 * [Committee Draft](http://docs.oasis-open.org/templates/TCHandbook/content/tcprocess/standardsapprovalprocess/committeedraft.htm)
 * [Public Review Draft](http://docs.oasis-open.org/templates/TCHandbook/content/tcprocess/standardsapprovalprocess/publicreview60day.htm)
 * [Committee Specification](http://docs.oasis-open.org/templates/TCHandbook/content/tcprocess/standardsapprovalprocess/committeespecification.htm)
