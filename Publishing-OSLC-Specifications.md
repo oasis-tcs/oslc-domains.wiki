@@ -112,29 +112,19 @@ Copyright © OASIS Open 2017. All Rights Reserved.
 
 
 # Finishing Up
-[ ] Check everything in
 
-[ ] Create new csprd01.zip file and put it in the oslc-domains/pub folder
+- [ ] Check everything into SCM and tag if desired
 
-[ ] Send to Chet and the TC for verification
+- [ ] Create new csprd01.zip file and upload it to the Kavi Documents, Working Drafts folder. 
 
-[ ] Update as needed, send final csprd01.zip to Chet.
+- [ ] Use [Publish a Committee Specification Draft](https://www.oasis-open.org/resources/tc-admin-requests/committee-specification-draft-creation-upload-request) or other appropriate [TC Administration Requests](http://www.oasis-open.org/resources/tc-admin-requests) for to ask for the document to be published.
 
 # Issues
 
-[ ] @context and @base properties in example JSONLD files use GitHub URIs. Its not clear where these should go - possibly on OASIS with a consistent sym link to the file, or open-services.net with the namespaces some place. Or we could leave it as it is since the GitHub repository is publicly accessible. This would be the simplest approach.
+[ ] @context and @base properties in example JSONLD files use GitHub URIs. Its not clear where these should go - possibly on OASIS with a consistent sym link to the file, or open-services.net with the namespaces some place. Or we could leave it as it is since the GitHub repository is publicly accessible. This would be the simplest approach. Resolution: these should use their open-services.net namespace path.
 
-[ ] Supporting Documents - Committee Notes, are these being published or just referenced from GitHub? For now, just reference from GitHub. Can a CSD or even OASIS Standard reference a committee note working draft?
+[ ] Supporting Documents - Committee Notes, are these being published or just referenced from GitHub? For now, just reference from GitHub. Can a CSD or even OASIS Standard reference a committee note working draft. Use the status field to indicate its Work in progress as described above.
 
 ## Possible ReSpec Updates
 
-[ ] Change the text generated for any relatedWork elements from title, to title. Work in progress. Current draft: 
-
-For example: 
-Related work: This specification is related to: OSLC Core Version 3.0: Link Guidance. Work in progress. Current draft: https://tools.oasis-open.org/version-control/svn/oslc-core/trunk/supporting-docs/link-guidance.html 
-instead of: 
-Related work: This specification is related to: * OSLC Core Version 3.0: Link Guidance, https://tools.oasis-open.org/version-control/svn/oslc-core/trunk/supporting-docs/link-guidance.html
-
-[ ] Change Latest versions: to Latest version:
-
-[ ] Switch the order of latest and previous version, the references should be This version, Previous version, Latest version.
+(none at this time)
