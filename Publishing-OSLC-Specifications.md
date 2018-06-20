@@ -38,42 +38,38 @@ The first step is to make and commit specific edits to the ReSpec source documen
 
 - [ ] Make sure the respec-oasis-common.js and respecConfig scripts have attribute class='remove'
 
-[ ] Change specStatus to the appropriate status based on the document state: "CSD", "CSPRD" or "CS"
+- [ ] Change specStatus to the appropriate status based on the document state: "CSD", "CSPRD" or "CS"
 
-[ ] Set the revision number, e.g., "01", "02"
+- [ ] Set the revision number, e.g., "01", "02"
 
-[ ] Update publishDate to the date specified in the TC vote, e.g., "2017-09-29"
+- [ ] Update publishDate to the date specified in the TC vote, e.g., "2017-09-29"
 
-[ ] The shapes .ttl files in GitHub need to have @base changed to their stable open-services.net/ns URI.
+- [ ] The shapes .ttl files in GitHub should have @base changed to their stable open-services.net/ns URI.
 
-[ ] Update the Change History to summarize the changes in this revision, e.g., the changes between revision 01 and 02.
+- [ ] Update the Change History to summarize the changes in this revision, e.g., the changes between revision 01 and 02.
 
-[ ] Set thisVersion: to the URL to the published OASIS document URI using [OASIS Naming Directives](http://docs.oasis-open.org/specGuidelines/ndr/namingDirectives.html):
+- [ ] Set thisVersion: to the URL to the published OASIS document URI using [OASIS Naming Directives](http://docs.oasis-open.org/specGuidelines/ndr/namingDirectives.html). <br><br>For example: http://docs.oasis-open.org/oslc-domains/cm/v3.0/csprd01/part1-change-mgt/cm-v3.0-csprd01-part1-change-mgt.html
 
-For example: http://docs.oasis-open.org/oslc-domains/cm/v3.0/csprd01/part1-change-mgt/cm-v3.0-csprd01-part1-change-mgt.html
+- [ ] Set latestVersion: to the sym link used when OASIS publishes the specifications, not the link to the document in GitHub. This URL doesn’t change and setting it in the source eliminates the need to edit it when publishing.<br><br>For example: http://docs.oasis-open.org/oslc-domains/cm/v3.0/cm-v3.0-part1-change-mgt.html
 
-[ ] Set latestVersion: to the sym link used when OASIS publishes the specifications, not the link to the document in GitHub. This URL doesn’t change and setting it in the source eliminates the need to edit it when publishing.
+- [ ] Update the preVersion value to refer to the previously published OASIS document if any. Use "" if there was no previously published OASIS document.
 
-For example: http://docs.oasis-open.org/oslc-domains/cm/v3.0/cm-v3.0-part1-change-mgt.html
+- [ ] Including references to open-services.net specification documents in a relatedWork element in the respecConfig if needed. Use status: "Work in progress. Current draft" for committee note references that are not yet published.
 
-[ ] Update the preVersion value to refer to the previously published OASIS document if any. Use N/A if there was no previously published OASIS document.
+- [ ] The additionalArtifacts: href: property should be the same URI as the thisVersion: URI.
 
-[ ] Including references to open-services.net specification documents in a relatedWork element in the respecConfig. 
-
-[ ] The additionalArtifacts: href: property should be the same URI as the thisVersion: URI.
-
-[ ] Remove the edDraftURI: field
+- [ ] Remove the edDraftURI: field
 
 ## Create the published HTML
 
 For each multi-part document making up the complete specification:
 
-[ ] Run ReSpec on each of the ReSpec source files and capture the resulting generated HTML
+- [ ] Run ReSpec on each of the ReSpec source files and capture the resulting generated HTML
 
 1. Open the .html source file with Firefox
 1. Click on ReSpec Button and select `Save Snapshot`
-1. Select Open in Firefox (ReSpec save option doesn’t provide an option for selecting the file name)
-1. Save Page As… using the [OASIS Naming Directives](http://docs.oasis-open.org/specGuidelines/ndr/namingDirectives.html). 
+1. The generated file will be stored in your downloads folder using {domain-short-name}.html
+1. Move this page to the desired publish folder and rename using the [OASIS Naming Directives](http://docs.oasis-open.org/specGuidelines/ndr/namingDirectives.html). 
   * Specification: `[WP-abbrev]-[version-id]-[stage-abbrev][revisionNumber].[ext]`
   * Multi-part Specification: `[WP-abbrev]-[version-id]-[stage-abbrev][revisionNumber]-[partNumber]-[partName].[ext]`
 
@@ -84,30 +80,20 @@ For example:
 
 Note: Bibliography and additional artifact links use the folder and component stage names since they are other components that go with the specification.
 
-## Edit the generated HTML
+## Completing the generated HTML
 
-[ ] Copy the source for the oslc-styles.css, table_styles.css and definition-styles from the styles folder to the Firefox generated *_files folder.
+- [ ] Copy the source for the oslc-styles.css, table_styles.css and definition-styles from the styles folder in GitHub to the styles folder in your publish folder
 
-[ ] Copy any impages used by the specification document from the source folder to the Firefox generated *_files folder.
+- [ ] Copy any impages used by the specification document from the source folder to the images folder in your publish folder.
 
-[ ] Remove the hyperlink for Previous edition: N/A if any.
-
-[ ] Change "(this document)</span>" to "</span> (this document)" so that it is not italicized.
-[ ] For This version, Previous version, and Latest Version, add a second link to the pdf file. The URL is the same except change .html to .pdf. At the end of the HTML </a> add a <br>, copy the the whole HTML anchor element, paste after the <br> and change .html to .pdf.
-
-[ ] Verify the results are formatted correctly in a number of browsers to see if there are HTML generation issues, verify all links
+- [ ] Verify the results are formatted correctly in a number of browsers to see if there are HTML generation issues, verify all links
 
 ## Create the published PDF
 
 Use Adobe Acrobat with the Firefox plugin to generate the PDF files from the completed HTML files. Another potential option is described in https://www.nickvahalik.com/blog/finally-html-pdf-workflow-works.
 
-[ ] Use Adobe Acrobat to edit the PDF files to add the page footers that includes the TC vote date and extra page breaks
+Use Adobe Acrobat to edit the PDF files to add the page footers that includes the TC vote date and extra page breaks
 
-[ ] Verify the formatting and links HTML print to PDF file supports generation of left, middle and right page headers and footers, but it is not flexible enough to support OASIS footer format, and Acrobat does not recognize these as footers to edit, so they have to be deleted: oslc-core-v3.0-csprd02-part1-overview Standards Track Work Product Copyright © OASIS Open 2017. All Rights Reserved. 05 January 2017
-
-[ ] Under Additional artifacts, it looks like the folders /contexts/, /schema/, and /vocab/ should be listed too, right? They are related machine readable files. So, for example: * JSON schema: http://docs.oasis-open.org/oslc-core/oslc-core/v3.0/csd01/schema/Compact-schema.json <jra>The vocabulary and shapes files vocab/* and shapes/* are actually published at open-services.net/ns as these must be referenced from the OSLC namespaces. These files are also published as HTML included in the other parts, so it would be somewhat redundant to include them as additional artifacts. The JSON schema is generally not intended to be read and would likely be seen as noise to reviewers.</jra>
-
-### Generate PDF
  1. Open HTML file in Firefox and use Adobe Acrobat DC - Create PDF add-on to generate the PDF file
   1. Set preferences to  NOT place headers and footers on new page - this prevents the generator from creating headers and footers
   1. Set preferences for 0.5 in left and right margin
