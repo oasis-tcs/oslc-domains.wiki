@@ -12,7 +12,7 @@ Some documents are being developed actively, while others are waiting to be assi
 
 Title | Status | Date of last status change | Editor | Reviewers
 ----- | ------ | ------ | ------------ | ---------------------------
-[Architecture Management](https://rawgit.com/oasis-tcs/oslc-domains/master/am/architecture-management-spec.html) | WD | | Jim Amsden | Full TC 
+[Architecture Management](https://rawgit.com/oasis-tcs/oslc-domains/master/am/architecture-management-spec.html) | WD | 2018-07-19, ready to submit for public review | Jim Amsden | Full TC 
 [Change Management](https://rawgit.com/oasis-tcs/oslc-domains/master/cm/change-mgt.html) | WD | | Jim Amsden | Ready for final TC review for CSD and CSPRD
 [Requirements Management](https://rawgit.com/oasis-tcs/oslc-domains/master/rm/requirements-management-spec.html) | WD | | Mark Schulte | Ian Green
 [Asset Management](https://rawgit.com/oasis-tcs/oslc-domains/master/asset/asset-management-spec.html) | M | |  | Gray Bachelor 
