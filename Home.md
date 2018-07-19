@@ -14,7 +14,7 @@ Title | Status | Date of last status change | Editor | Reviewers
 ----- | ------ | ------ | ------------ | ---------------------------
 [Architecture Management](https://rawgit.com/oasis-tcs/oslc-domains/master/am/architecture-management-spec.html) | WD | 2018-07-19, ready to submit for public review | Jim Amsden | Full TC 
 [Change Management](https://rawgit.com/oasis-tcs/oslc-domains/master/cm/change-mgt.html) | WD | | Jim Amsden | Ready for final TC review for CSD and CSPRD
-[Requirements Management](https://rawgit.com/oasis-tcs/oslc-domains/master/rm/requirements-management-spec.html) | WD | | Mark Schulte | Ian Green
+[Requirements Management](https://rawgit.com/oasis-tcs/oslc-domains/master/rm/requirements-management-spec.html) | WD | CSPRD01 in public review, completes 2018-08-02 | Mark Schulte | Ian Green
 [Asset Management](https://rawgit.com/oasis-tcs/oslc-domains/master/asset/asset-management-spec.html) | M | |  | Gray Bachelor 
 [Automation](https://rawgit.com/oasis-tcs/oslc-domains/master/auto/automation-spec.html) | M | |  | Full TC 
 [Performance Monitoring](https://rawgit.com/oasis-tcs/oslc-domains/master/pm/performance-monitoring-spec.html) | M | | | Full TC 
