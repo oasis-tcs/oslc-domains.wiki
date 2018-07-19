@@ -13,7 +13,7 @@ Some documents are being developed actively, while others are waiting to be assi
 Title | Status | Date of last status change | Editor | Reviewers
 ----- | ------ | ------ | ------------ | ---------------------------
 [Architecture Management](https://rawgit.com/oasis-tcs/oslc-domains/master/am/architecture-management-spec.html) | WD | 2018-07-19, ready to submit for public review | Jim Amsden | Full TC 
-[Change Management](https://rawgit.com/oasis-tcs/oslc-domains/master/cm/change-mgt.html) | WD | | Jim Amsden | Ready for final TC review for CSD and CSPRD
+[Change Management](https://rawgit.com/oasis-tcs/oslc-domains/master/cm/change-mgt.html) | CS | CS01 published requesting statements of use | Jim Amsden | Ready for final TC review for CSD and CSPRD
 [Requirements Management](https://rawgit.com/oasis-tcs/oslc-domains/master/rm/requirements-management-spec.html) | WD | CSPRD01 in public review, completes 2018-08-02 | Mark Schulte | Ian Green
 [Asset Management](https://rawgit.com/oasis-tcs/oslc-domains/master/asset/asset-management-spec.html) | WD | Ready for TC review |  | Gray Bachelor 
 [Automation](https://rawgit.com/oasis-tcs/oslc-domains/master/auto/automation-spec.html) | WD | Ready for TC review  |  | Full TC 
@@ -23,6 +23,7 @@ Title | Status | Date of last status change | Editor | Reviewers
 ### States
  * WD - Working draft has been reformatted to conform to OASIS requirements and is being actively edited actively
  * M - Migrated from previous repository but not yet started
+ * CS - Committee Specification
  * Current primary reviewers **in bold**
  * TC review in progress - Document ready for review, emphasis on primary reviewers but all TC members encouraged to review
  * Requires additional review - Primary reviews complete, all TC members encouraged to read through and provide any additional comments
