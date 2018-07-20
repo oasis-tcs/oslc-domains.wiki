@@ -19,6 +19,10 @@ Title | Status | Date of last status change | Editor | Reviewers
 [Automation](https://rawgit.com/oasis-tcs/oslc-domains/master/auto/automation-spec.html) | WD | Ready for TC review  |  | Full TC 
 [Performance Monitoring](https://rawgit.com/oasis-tcs/oslc-domains/master/pm/performance-monitoring-spec.html) | WD | Ready for TC review  | | Full TC 
 [Quality Management](https://rawgit.com/oasis-tcs/oslc-domains/master/qm/quality-management-spec.html) | M | | Gray Bachelor | Jad El-Khoury 
+[Reporting](https://www.oasis-open.org/committees/document.php?document_id=61060&wg_abbrev=oslc-core) |  | |  |  
+[Reconciliation](https://www.oasis-open.org/committees/document.php?document_id=61060&wg_abbrev=oslc-core) |  | |  |  
+[Product Definition](https://www.oasis-open.org/committees/document.php?document_id=61068&wg_abbrev=oslc-domains) |  | |  |  
+[Estimation and Measurement](https://www.oasis-open.org/committees/document.php?document_id=61068&wg_abbrev=oslc-domains) |  | |  |  
 
 ### States
  * WD - Working draft has been reformatted to conform to OASIS requirements and is being actively edited actively
