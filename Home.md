@@ -15,9 +15,9 @@ Title | Status | Date of last status change | Editor | Reviewers
 [Architecture Management](https://rawgit.com/oasis-tcs/oslc-domains/master/am/architecture-management-spec.html) | WD | 2018-07-19, ready to submit for public review | Jim Amsden | Full TC 
 [Change Management](https://rawgit.com/oasis-tcs/oslc-domains/master/cm/change-mgt.html) | CS | CS01 published requesting statements of use | Jim Amsden | Ready for final TC review for CSD and CSPRD
 [Requirements Management](https://rawgit.com/oasis-tcs/oslc-domains/master/rm/requirements-management-spec.html) | WD | CSPRD01 in public review, completes 2018-08-02 | Mark Schulte | Ian Green
-[Asset Management](https://rawgit.com/oasis-tcs/oslc-domains/master/asset/asset-management-spec.html) | WD | Ready for TC review |  | Gray Bachelor 
-[Automation](https://rawgit.com/oasis-tcs/oslc-domains/master/auto/automation-spec.html) | WD | Ready for TC review  |  | Full TC 
-[Performance Monitoring](https://rawgit.com/oasis-tcs/oslc-domains/master/pm/performance-monitoring-spec.html) | WD | Ready for TC review  | | Full TC 
+[Asset Management](https://rawgit.com/oasis-tcs/oslc-domains/master/asset/asset-management-spec.html) | WD | Ready for TC review | Jim Amsden | Gray Bachelor 
+[Automation](https://rawgit.com/oasis-tcs/oslc-domains/master/auto/automation-spec.html) | WD | Ready for TC review  | Jim Amsden | John Arwe 
+[Performance Monitoring](https://rawgit.com/oasis-tcs/oslc-domains/master/pm/performance-monitoring-spec.html) | WD | Ready for TC review  | Jim Amsden |  
 [Quality Management](https://rawgit.com/oasis-tcs/oslc-domains/master/qm/quality-management-spec.html) | M | | Gray Bachelor | Jad El-Khoury 
 [Reporting](https://www.oasis-open.org/committees/document.php?document_id=61060&wg_abbrev=oslc-core) |  | |  |  
 [Reconciliation](https://www.oasis-open.org/committees/document.php?document_id=61060&wg_abbrev=oslc-core) |  | |  |  
