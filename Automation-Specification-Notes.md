@@ -8,8 +8,6 @@ Automation predates Actions
 
 Automation resources define automation plans, request and results for SDLC lifecycle operations.
 
-￼
-
 **Automation Plan**: a unit of automation available for execution - function definition
 * parameterDefinition - plan parameters
 * usesExecutionEnvironment - execution environment details, OS, DB, browser, etc.
@@ -43,9 +41,10 @@ The Actions specification reuses Automation resources to define an Automation Re
 
 Historical note: Actions started off in Change Management as a way to change the state of a ChangeRequest. Because Actions are applicable to other things, the open-services.net working group decided to extract CM actions content out into a separate Actions spec. Actions were also integrated Automation as described above. But Automation ground to a halt and the Automation TC was abandoned. As a result, OSLC Change Management 3.0 depended on Actions that didn’t exist anymore.
 
-Current Status:
+## Current Status
 
-Automation:
+### Automation
+
 * Automation 2.1 was [promoted to Finalization](http://open-services.net/pipermail/oslc-automation_open-services.net/2015-February/002668.html) 17 Feb, 2015.
 * Automation specification development [moved to OASIS](http://open-services.net/pipermail/oslc-automation_open-services.net/2015-February/002668.html) in the Automation TC
 * However the Automation TC lost its chair and failed to meet, and was eventually disbanded
@@ -54,7 +53,8 @@ Automation:
 * OSLC Configuration Management Specification 1.0 shapes reference oslc_auto namespace and use about 15 Automation properties, primarily for oslc_config:Activity for providing information on the state of long running activities such as creating a baseline. 
 * OSLC Configuration Management 1.0 requires an extension to Automation 2.0 for an oslc_auto:progress property. See this [email](http://open-services.net/pipermail/oslc-automation_open-services.net/2015-October/002671.html).
 
-Actions:
+### Actions
+
 * open-services.net [Actions 2.0](http://open-services.net/wiki/core/Actions-2.0/) was [promoted to finalization](http://open-services.net/pipermail/oslc-automation_open-services.net/2015-February/002669.html) on 17 Feb, 2015, along with Automation 2.1.
 * [Actions 2.0](https://tools.oasis-open.org/version-control/browse/wsvn/oslc-core/trunk/specs/actions.html) was moved to OASIS OSLC Core TC. There has been no further work on this specification, and it is not included in the OSLC Core 3.0 multi-part specification.
 * An early version of OSLC Configuration Management 1.0 did utilize actions to define operations on configuration management resources. But this has been removed.
