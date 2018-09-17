@@ -60,3 +60,9 @@ Historical note: Actions started off in Change Management as a way to change the
 * An early version of OSLC Configuration Management 1.0 did utilize actions to define operations on configuration management resources. But this has been removed.
 * The OSLC Change Management 3.0 specification did refer to a [specific actions profile](https://github.com/oasis-tcs/oslc-domains/blob/master/cm/change-mgt-actions.html) for describing how to change the state of a ChangeRequest, but this was not included in the Change Management 3.0 Specification, CS02.
 * An early version of Actions (maybe 1.0?) is implemented in Rational Team Concert. But there are no known implementations of Actions 2.0. 
+
+Proposed recommendation:
+1. Review Automation 2.1 changes to ensure compatibility with 2.0 implementations
+2. Add new oslc_auto:progress as needed by Configuration Management
+3. Leave Actions 2.0 as an OSLC Core 3.0 working draft
+
