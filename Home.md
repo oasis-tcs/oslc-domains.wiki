@@ -12,17 +12,17 @@ Some documents are being developed actively, while others are waiting to be assi
 
 Title | Status | Description | Editor | Reviewers
 ----- | ------ | ------ | ------------ | ---------------------------
-[Architecture Management](https://rawgit.com/oasis-tcs/oslc-domains/master/am/architecture-management-spec.html) | CSPRS01 | 2018-08-24, in public review | Jim Amsden |  
+[Architecture Management](https://rawgit.com/oasis-tcs/oslc-domains/master/am/architecture-management-spec.html) | CS01 | Public review completed | Jim Amsden |  
 [Change Management](https://rawgit.com/oasis-tcs/oslc-domains/master/cm/change-mgt.html) | CS | CS02 published requesting statements of use | Jim Amsden | 
 [Requirements Management](https://rawgit.com/oasis-tcs/oslc-domains/master/rm/requirements-management-spec.html) | CS | CS01 published, ready to request statements of use | Jad El-Khoury, Mark Schulte | Ian Green
 [Asset Management](https://rawgit.com/oasis-tcs/oslc-domains/master/asset/asset-management-spec.html) | WD | Ready for TC review | Jim Amsden | Gray Bachelor 
 [Automation](https://rawgit.com/oasis-tcs/oslc-domains/master/auto/automation-spec.html) | WD | Ready for TC review  | Jim Amsden | John Arwe 
 [Performance Monitoring](https://rawgit.com/oasis-tcs/oslc-domains/master/pm/performance-monitoring-spec.html) | WD | Ready for TC review  | Jim Amsden |  
 [Quality Management](https://rawgit.com/oasis-tcs/oslc-domains/master/qm/quality-management-spec.html) | WD | | Gray Bachelor | Jad El-Khoury 
-[Reporting](https://www.oasis-open.org/committees/document.php?document_id=61060&wg_abbrev=oslc-core) | In Finalization | Draft document, in convergence, Inactive workgroup since March 2012 |  |  
-[Reconciliation](https://www.oasis-open.org/committees/document.php?document_id=61060&wg_abbrev=oslc-core) | In Finalization  | But was approved by [StC vote](http://open-services.net/wiki/steering-committee/Mailing-List-Voting-Records/#oslc-perfmon-v2) |  |  
+[Reporting](https://www.oasis-open.org/committees/document.php?document_id=61060&wg_abbrev=oslc-core) | Obsolete | Draft document, in convergence, Inactive workgroup since March 2012, obsolete and replaced by OSLC Core 2.0 |  |  
+[Reconciliation](https://www.oasis-open.org/committees/document.php?document_id=61060&wg_abbrev=oslc-core) | In Finalization  | But was approved by [StC vote](http://open-services.net/wiki/steering-committee/Mailing-List-Voting-Records/#oslc-perfmon-v2), migrate as-is |  |  
 [Product Definition](https://www.oasis-open.org/committees/document.php?document_id=61068&wg_abbrev=oslc-domains) | Abandoned | Current Drafts abandoned because of overlap with Configuration Management |  |  
-[Estimation and Measurement](https://www.oasis-open.org/committees/document.php?document_id=61068&wg_abbrev=oslc-domains) | Draft, In Convergence | But was approved by [StC vote](http://open-services.net/wiki/steering-committee/Mailing-List-Voting-Records/#oslc-perfmon-v2) |  |  
+[Estimation and Measurement](https://www.oasis-open.org/committees/document.php?document_id=61068&wg_abbrev=oslc-domains) | Draft, In Convergence | But was approved by [StC vote](http://open-services.net/wiki/steering-committee/Mailing-List-Voting-Records/#oslc-perfmon-v2), migrate is-is |  |  
 
 ### States
  * WD - Working draft has been reformatted to conform to OASIS requirements and is being actively edited actively
