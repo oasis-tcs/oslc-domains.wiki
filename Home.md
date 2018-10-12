@@ -17,7 +17,7 @@ Title | Status | Description | Editor | Reviewers
 [Requirements Management](https://rawgit.com/oasis-tcs/oslc-domains/master/rm/requirements-management-spec.html) | CS | CS01 published, ready to request statements of use | Jad El-Khoury, Mark Schulte | Ian Green
 [Asset Management](https://rawgit.com/oasis-tcs/oslc-domains/master/asset/asset-management-spec.html) | WD | Ready for TC review | Jim Amsden | Gray Bachelor 
 [Automation](https://rawgit.com/oasis-tcs/oslc-domains/master/auto/automation-spec.html) | WD | Ready for TC review  | Jim Amsden | John Arwe 
-[Performance Monitoring](https://rawgit.com/oasis-tcs/oslc-domains/master/pm/performance-monitoring-spec.html) | WD | Ready for TC review  | Jim Amsden |  
+[Performance Monitoring](https://rawgit.com/oasis-tcs/oslc-domains/master/perfmon/performance-monitoring-spec.html) | WD | Ready for TC review  | Jim Amsden |  
 [Quality Management](https://rawgit.com/oasis-tcs/oslc-domains/master/qm/quality-management-spec.html) | WD | | Gray Bachelor | Jad El-Khoury 
 [Reporting](https://www.oasis-open.org/committees/document.php?document_id=61060&wg_abbrev=oslc-core) | Obsolete | Draft document, in convergence, Inactive workgroup since March 2012, obsolete and replaced by OSLC Core 2.0 |  |  
 [Reconciliation](https://www.oasis-open.org/committees/document.php?document_id=61060&wg_abbrev=oslc-core) | In Finalization  | But was approved by [StC vote](http://open-services.net/wiki/steering-committee/Mailing-List-Voting-Records/#oslc-perfmon-v2), migrate as-is |  |  
