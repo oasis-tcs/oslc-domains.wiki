@@ -20,7 +20,7 @@ Title | Status | Description | Editor | Reviewers
 [Performance Monitoring](https://rawgit.com/oasis-tcs/oslc-domains/master/perfmon/performance-monitoring-spec.html) | WD | Ready for TC review  | Jim Amsden |  
 [Quality Management](https://rawgit.com/oasis-tcs/oslc-domains/master/qm/quality-management-spec.html) | WD | | Gray Bachelor | Jad El-Khoury 
 [Reporting](https://www.oasis-open.org/committees/document.php?document_id=61060&wg_abbrev=oslc-core) | Obsolete | Draft document, in convergence, Inactive workgroup since March 2012, obsolete and replaced by OSLC Core 2.0 |  |  
-[Reconciliation](http://open-services.net/wiki/reconciliation/OSLC-Reconciliation-Specification-Version-2.0/) | In Finalization  | But was approved by [StC vote](http://open-services.net/wiki/steering-committee/Mailing-List-Voting-Records/#oslc-perfmon-v2), migrate as-is |  |  
+[Reconciliation](http://open-services.net/wiki/reconciliation/OSLC-Reconciliation-Specification-Version-2.0/) | Needs migration  | But was approved by [StC vote](http://open-services.net/wiki/steering-committee/Mailing-List-Voting-Records/#oslc-perfmon-v2), migrate as-is |  |  
 [Product Definition](https://www.oasis-open.org/committees/document.php?document_id=61068&wg_abbrev=oslc-domains) | Abandoned | Current Drafts abandoned because of overlap with Configuration Management |  |  
 [Estimation and Measurement](http://open-services.net/wiki/estimation-and-measurement/Estimation-and-Measurement-Service-Version-1.0:-REST-API/) | Needs migration | Was approved by [StC vote](http://open-services.net/wiki/steering-committee/Mailing-List-Voting-Records/#oslc-perfmon-v2), migrate is-is |  |  
 
