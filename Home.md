@@ -13,7 +13,7 @@ Some documents are being developed actively, while others are waiting to be assi
 Title | Status | Description | Editor | Reviewers
 ----- | ------ | ------ | ------------ | ---------------------------
 [Architecture Management](https://rawgit.com/oasis-tcs/oslc-domains/master/am/architecture-management-spec.html) | CS01 | Public review completed | Jim Amsden |  
-[Change Management](https://rawgit.com/oasis-tcs/oslc-domains/master/cm/change-mgt.html) | CS | CS02 published requesting statements of use | Jim Amsden | 
+[Change Management](https://rawgit.com/oasis-tcs/oslc-domains/master/cm/change-mgt.html) | CS02 | CS02 published requesting statements of use | Jim Amsden | 
 [Requirements Management](https://rawgit.com/oasis-tcs/oslc-domains/master/rm/requirements-management-spec.html) | CS01 | CS01 published, ready to request statements of use | Jad El-Khoury, Mark Schulte | Ian Green
 [Asset Management](https://rawgit.com/oasis-tcs/oslc-domains/master/asset/asset-management-spec.html) | WD | Ready for TC review | Jim Amsden | Gray Bachelor 
 [Automation](https://rawgit.com/oasis-tcs/oslc-domains/master/auto/automation-spec.html) | WD | Ready for TC review  | Jim Amsden | John Arwe 
